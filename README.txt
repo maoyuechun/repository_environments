@@ -1,0 +1,1 @@
+This directory is used to practice virtual environment related operation in Python. 
